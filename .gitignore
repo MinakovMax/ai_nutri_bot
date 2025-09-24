@@ -1,0 +1,62 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.pdb
+*.so
+*.dll
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# Packaging / build
+build/
+dist/
+*.egg-info/
+.wheels/
+
+# Testing
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Type checkers & linters
+.mypy_cache/
+.pytype/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs & runtime
+*.log
+*.sqlite*
+*.db
+
+# OS / Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.code-workspace
+
+# Env & secrets
+.env
+.env.*
+!.env.example
+
+# Docker
+*.pid
+docker-compose.override.yml
+
+# PyEnv / Poetry / Others
+.python-version
+poetry.lock
+
+# Node leftovers (если появятся фронт-скрипты)
+node_modules/
