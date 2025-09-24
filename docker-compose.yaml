@@ -1,0 +1,15 @@
+version: "3.9"
+
+services:
+  nutri-bot:
+    build: .
+    image: nutri-bot:latest
+    restart: unless-stopped
+    # все переменные возьмём из .env (лежит рядом с compose-файлом)
+    env_file:
+      - .env
+    # дополнительно можно задать/переопределить переменные тут
+    environment:
+      NUTRIENTS_CSV_PATH: /data/nutrients_per100g.csv
+    volumes:
+      - ./nutrients_per100g.csv:/data/nutrients_per100g.csv:ro
